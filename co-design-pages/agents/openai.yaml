@@ -1,0 +1,13 @@
+interface:
+  display_name: 提问式页面共创
+  short_description: 每次讨论一个关键设计问题，逐步明确页面交互与布局，再生成并迭代
+  default_prompt: 使用 $co-design-pages，通过一次一个问题的方式，和我一起确定这个页面，最后生成设计。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

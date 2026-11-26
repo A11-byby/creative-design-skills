@@ -1,0 +1,4 @@
+interface:
+  display_name: "草野绘本插画"
+  short_description: "默认生成米黄纸底、橄榄绿与手绘墨线的复古绘本插画，保留清淡田园变体"
+  default_prompt: "使用 $pastoral-storybook-illustration 画一张两只中华田园犬在草地上晾晒床单的手机壁纸。"
